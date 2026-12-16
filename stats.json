@@ -2,28 +2,28 @@
   "pilots": [
     {
       "name": "JohnDoe",
-      "hours": 25124,
-      "flights": 12555,
+      "hours": 25127,
+      "flights": 12556,
       "rank": "Captain"
     },
     {
       "name": "JaneSmith",
-      "hours": 25026,
+      "hours": 25029,
       "flights": 12615,
       "rank": "First Officer"
     },
     {
       "name": "AlexPilot",
-      "hours": 25082,
+      "hours": 25085,
       "flights": 12320,
       "rank": "Second Officer"
     },
     {
       "name": "KakoytoPilot",
-      "hours": 53888,
-      "flights": 12620,
+      "hours": 53890,
+      "flights": 12621,
       "rank": "Captain"
     }
   ],
-  "last_updated": "2026-12-16T12:38:14.755722"
+  "last_updated": "2026-12-16T21:27:40.571054"
 }
